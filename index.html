@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PLAY ON FITNESS</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body class="bg-white text-black dark:bg-black dark:text-white">
@@ -23,15 +24,15 @@
     </header>
 
     <main>
-        <section class="bg-gray-200 dark:bg-gray-900 px-4 py-20 md:px-12 ">
-            <p class="font-semibold">JAIPUR'S PREMIUM GYM</p>
-            <h1 class="text-4xl md:text-6xl font-bold uppercase max-w-xl">
-                Transform your body, <span class="text-red-500">build a stronger you</span>
-            </h1>
-            <a href="contact.html"
-                class="inline-block mt-6 px-6 py-3 rounded-lg bg-red-600 text-white hover:bg-red-700 focus:bg-red-700">Join
-                Now</a>
-
+        <section class="relative text-white">
+            <img src="images/hero.png" alt="gym background"
+                class="absolute inset-0 w-full h-full object-cover object-top">
+            <div class="relative bg-black/50 px-4 py-20 md:px-12">
+                <p class="font-semibold">JAIPUR'S PREMIUM GYM</p>
+                <h1 class="text-4xl md:text-6xl font-bold uppercase max-w-xl">Transform your body, <span
+                        class="text-red-500">build a stronger you</span></h1>
+                <a href="contact.html" class="inline-block mt-6 px-6 py-3 rounded-lg bg-red-600 text-white">Join Now</a>
+            </div>
 
         </section>
         <section class="bg-gray-100 dark:bg-gray-950">
@@ -42,6 +43,53 @@
                 <p><span class="block text-2xl font-bold text-red-500">JAIPUR</span> Prime Location</p>
             </div>
         </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center px-4 py-12 md:px-12">
+            <img src="images/about.png" alt="Play On Fitness gym with dumbbell rack and benches"
+                class="w-full aspect-video object-cover rounded-lg">
+
+            <div>
+                <p class="font-semibold text-red-500">ABOUT US</p>
+                <h2 class="text-3xl font-bold">About Play On Fitness</h2>
+                <p class="mt-4">Play On Fitness is a premium gym in Jaipur for anyone who wants to get stronger,
+                    healthier and more confident. We offer modern equipment, certified trainers and a friendly
+                    environment for every fitness level.</p>
+                <p class="mt-4">Whether you are a beginner or a regular lifter, our trainers help you set clear goals
+                    and follow the right workout plan. Join us and start your fitness journey today.</p>
+
+            </div>
+        </section>
+
+        <section class="px-4  py-12  md:px-12">
+            <h2 class="font-bold text-center text-3xl">why <span class="text-red-500">Choose Us?</span></h2>
+            <div class="flex flex-col md:flex-row gap-4 mt-8">
+                <article class="flex-1 p-6 rounded-lg border border-gray-300 dark;border-gray-800 hover:border-red-500">
+                    <i class="fa-solid fa-dumbbell text-3xl text-red-500 mb-3" aria-hidden="true"></i>
+                    <h3 class="font-bold">Modern Equipment</h3>
+                    <p>Well-maintained machines.</p>
+                </article>
+
+                <article class="flex-1 p-6 rounded-lg border border-gray-300 dark:border-gray-800 hover:border-red-500">
+                    <i class="fa-solid fa-user text-3xl text-red-500 mb-3" aria-hidden="true"></i>
+                    <h3 class="font-bold">Expert Trainers</h3>
+                    <p>Certified and experienced coaches.</p>
+                </article>
+
+                <article class="flex-1 p-6 rounded-lg border border-gray-300 dark:border-gray-800 hover:border-red-500">
+                    <i class="fa-solid fa-calendar-days text-3xl text-red-500 mb-3" aria-hidden="true"></i>
+                    <h3 class="font-bold">Flexible Plans</h3>
+                    <p>Plans for every fitness goal.</p>
+                </article>
+
+                <article class="flex-1 p-6 rounded-lg border border-gray-300 dark:border-gray-800 hover:border-red-500">
+                    <i class="fa-solid fa-location-dot text-3xl text-red-500 mb-3" aria-hidden="true"></i>
+                    <h3 class="font-bold">Prime Location</h3>
+                    <p>Easy to reach in Jaipur.</p>
+                </article>
+            </div>
+        </section>
+
+
     </main>
 
 </body>
