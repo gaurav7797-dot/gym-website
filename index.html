@@ -12,9 +12,22 @@
 <body class="bg-white text-black dark:bg-black dark:text-white">
     <header class="bg-gray-100 dark:bg-gray-950">
         <nav class="flex flex-wrap justify-between items-center gap-4 p-4">
-            <a href="index.html" class="text-3xl font-bold text-red-600">PLAY ON FITNESS</a>
+            <a href="index.html" class="text-2xl md:text-3xl font-bold text-red-600">PLAY ON FITNESS</a>
 
-            <div class="flex gap-6">
+            <!-- Phone menu -->
+            <details class="md:hidden">
+                <summary aria-label="Menu" class="list-none cursor-pointer text-2xl">☰</summary>
+                <div
+                    class="absolute left-4 right-4 z-10 mt-3 flex flex-col gap-3 p-4 rounded-lg border border-gray-300 dark:border-gray-800 bg-white dark:bg-gray-950">
+                    <a href="index.html" class="text-red-500">Home</a>
+                    <a href="services.html" class="hover:text-red-500 focus:text-red-500">Services</a>
+                    <a href="gallery.html" class="hover:text-red-500 focus:text-red-500">Gallery</a>
+                    <a href="contact.html" class="hover:text-red-500 focus:text-red-500">Contact</a>
+                </div>
+            </details>
+
+            <!-- Laptop menu -->
+            <div class="hidden md:flex gap-6">
                 <a href="index.html" class="text-red-500">Home</a>
                 <a href="services.html" class="hover:text-red-500 focus:text-red-500">Services</a>
                 <a href="gallery.html" class="hover:text-red-500 focus:text-red-500">Gallery</a>
@@ -22,7 +35,6 @@
             </div>
         </nav>
     </header>
-
     <main>
         <section class="relative text-white">
             <img src="images/hero.png" alt="gym background"
