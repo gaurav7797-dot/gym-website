@@ -7,14 +7,18 @@
     <title>PLAY ON FITNESS</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/png">
 </head>
 
 <body class="bg-white text-black dark:bg-black dark:text-white">
-    <header class="bg-gray-100 dark:bg-gray-950">
+    <header class=" sticky top-0 z-50 bg-gray-100 dark:bg-gray-950">
         <nav class="flex flex-wrap justify-between items-center gap-4 p-4">
-            <a href="index.html" class="text-2xl md:text-3xl font-bold text-red-600">PLAY ON FITNESS</a>
+            <a href="index.html" class="flex items-center gap-2 text-2xl md:text-3xl font-bold text-red-600">
+                <img src="images/favicon.png" alt="" class="w-10 h-10 md:w-12 md:h-12 rounded-lg object-cover">
+                PLAY ON FITNESS
+            </a>
 
-            <!-- Phone menu -->
+
             <details class="md:hidden">
                 <summary aria-label="Menu" class="list-none cursor-pointer text-2xl">☰</summary>
                 <div
@@ -26,7 +30,7 @@
                 </div>
             </details>
 
-            <!-- Laptop menu -->
+
             <div class="hidden md:flex gap-6">
                 <a href="index.html" class="text-red-500">Home</a>
                 <a href="services.html" class="hover:text-red-500 focus:text-red-500">Services</a>
@@ -57,7 +61,7 @@
         </section>
 
         <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center px-4 py-12 md:px-12">
-            <img src="images/about.png" alt="Play On Fitness gym with dumbbell rack and benches"
+            <img src="images/about.jpg" alt="Play On Fitness gym with dumbbell rack and benches"
                 class="w-full aspect-video object-cover rounded-lg">
 
             <div>
@@ -107,8 +111,8 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
                 <article class="overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
-                    <img src="images/program1.png" alt="Man doing a dumbbell curl"
-                        class="w-full aspect-video object-cover object-top">
+                    <img src="images/program1.jpg" alt="Man doing a dumbbell curl"
+                        class="w-full aspect-video object-cover">
                     <div class="flex items-center gap-4 p-4">
                         <i class="fa-solid fa-dumbbell text-3xl text-red-500" aria-hidden="true"></i>
                         <div>
@@ -119,8 +123,8 @@
                 </article>
 
                 <article class="overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
-                    <img src="images/program2.png" alt="Woman running on a treadmill"
-                        class="w-full aspect-video object-cover object-top">
+                    <img src="images/program2.jpg" alt="Woman running on a treadmill"
+                        class="w-full aspect-video object-cover">
                     <div class="flex items-center gap-4 p-4">
                         <i class="fa-solid fa-heart-pulse text-3xl text-red-500" aria-hidden="true"></i>
                         <div>
@@ -131,7 +135,7 @@
                 </article>
 
                 <article class="overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
-                    <img src="images/program3.png" alt="Trainer guiding a woman during a barbell exercise"
+                    <img src="images/program3.jpg" alt="Trainer guiding a woman during a barbell exercise"
                         class="w-full aspect-video object-cover object-top">
                     <div class="flex items-center gap-4 p-4">
                         <i class="fa-solid fa-users text-3xl text-red-500" aria-hidden="true"></i>
@@ -153,7 +157,7 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
                 <article
                     class="flex items-center overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
-                    <img src="images/trainer1.png" alt="trainer Rahul Saini" class="w-2/5 h-44 object-cover object-top">
+                    <img src="images/trainer1.jpg" alt="trainer Rahul Saini" class="w-2/5 h-44 object-cover object-top">
                     <div class="p-4">
                         <h3 class="font-bold">Rahul Saini</h3>
                         <p class="text-sm">Strength Specialist</p>
@@ -163,7 +167,7 @@
                 </article>
                 <article
                     class="flex items-center overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
-                    <img src="images/trainer2.png" alt="trainer Anjali Mehta"
+                    <img src="images/trainer2.jpg" alt="trainer Anjali Mehta"
                         class="w-2/5 h-44 object-cover object-top">
                     <div class="p-4">
                         <h3 class="font-bold">Anjali Mehta</h3>
@@ -174,7 +178,7 @@
                 </article>
                 <article
                     class="flex items-center overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
-                    <img src="images/trainer3.png" alt="trainer Dishant Saini"
+                    <img src="images/trainer3.jpg" alt="trainer Dishant Saini"
                         class="w-2/5 h-44 object-cover object-top">
                     <div class="p-4">
                         <h3 class="font-bold">Dishant Saini</h3>
@@ -191,7 +195,7 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
                 <article class="flex items-center gap-4 p-6 rounded-lg border border-gray-300 dark:border-gray-800">
-                    <img src="images/member1.png" alt="Rohan S."
+                    <img src="images/member1.jpg" alt="Rohan S."
                         class="w-20 h-20 shrink-0 rounded-full object-cover object-top">
                     <div>
                         <p>"The trainers are very supportive."</p>
@@ -201,7 +205,7 @@
                 </article>
 
                 <article class="flex items-center gap-4 p-6 rounded-lg border border-gray-300 dark:border-gray-800">
-                    <img src="images/member2.png" alt="Kunal P."
+                    <img src="images/member2.jpg" alt="Kunal P."
                         class="w-20 h-20 shrink-0 rounded-full object-cover object-top">
                     <div>
                         <p>"Clean gym with good equipment."</p>
@@ -211,7 +215,7 @@
                 </article>
 
                 <article class="flex items-center gap-4 p-6 rounded-lg border border-gray-300 dark:border-gray-800">
-                    <img src="images/member3.png" alt="Priya M"
+                    <img src="images/member3.jpg" alt="Priya M"
                         class="w-20 h-20 shrink-0 rounded-full object-cover object-top">
                     <div>
                         <p>"Flexible plans and a positive vibe."</p>
@@ -276,7 +280,7 @@
                 <p class="font-bold">Contact Info</p>
                 <p><i class="fa-solid fa-location-dot text-red-500" aria-hidden="true"></i> C-Scheme, Jaipur - 302001
                 </p>
-                <p><i class="fa-solid fa-phone text-red-500" aria-hidden="true"></i> +91 98765 4XXXX</p>
+                <p><i class="fa-solid fa-phone text-red-500" aria-hidden="true"></i> +91 9772747797</p>
                 <p><i class="fa-solid fa-envelope text-red-500" aria-hidden="true"></i> hello@playonfitness.in</p>
             </div>
 
