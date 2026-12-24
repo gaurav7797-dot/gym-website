@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERVICES|PLAY ON FITNESS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="bg-white text-black dark:bg-black dark:text-white">
+    <header class="bg-gray-100 dark:bg-gray-950">
+        <nav class="flex flex-wrap justify-between items-center gap-4 p-4">
+            <a href="index.html" class="text-2xl md:text-3xl font-bold text-red-600">PLAY ON FITNESS</a>
+
+            <!-- Phone menu -->
+            <details class="md:hidden">
+                <summary aria-label="Menu" class="list-none cursor-pointer text-2xl">☰</summary>
+                <div
+                    class="absolute left-4 right-4 z-10 mt-3 flex flex-col gap-3 p-4 rounded-lg border border-gray-300 dark:border-gray-800 bg-white dark:bg-gray-950">
+                    <a href="index.html" class="hover:text-red-500 focus:text-red-500">Home</a>
+                    <a href="services.html" class="text-red-500">Services</a>
+                    <a href="gallery.html" class="hover:text-red-500 focus:text-red-500">Gallery</a>
+                    <a href="contact.html" class="hover:text-red-500 focus:text-red-500">Contact</a>
+                </div>
+            </details>
+
+            <!-- Laptop menu -->
+            <div class="hidden md:flex gap-6">
+                <a href="index.html" class="hover:text-red-500 focus:text-red-500">Home</a>
+                <a href="services.html" class="text-red-500">Services</a>
+                <a href="gallery.html" class="hover:text-red-500 focus:text-red-500">Gallery</a>
+                <a href="contact.html" class="hover:text-red-500 focus:text-red-500">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <main class="px-4 py-12 md:px-12">
+
+        <section class="mt-8 mb-12">
+            <section class="relative -mx-4 -mt-20 md:-mx-12 text-white">
+                <img src="images/services-banner.png" alt="Man doing a dumbbell curl in the gym"
+                    class="absolute inset-0 w-full h-full object-cover object-right">
+
+                <div class="relative bg-black/50 px-4 py-16 md:px-12">
+                    <p class="font-semibold">OUR SERVICES</p>
+                    <h1 class="text-4xl md:text-5xl font-bold uppercase max-w-xl">
+                        Premium fitness services for <span class="text-red-500">real results</span>
+                    </h1>
+                    <p class="mt-3 max-w-md">Training programs, expert guidance and great facilities under one roof in
+                        Jaipur.</p>
+
+                    <div class="flex flex-wrap gap-4 mt-6">
+                        <a href="contact.html"
+                            class="px-6 py-3 rounded-lg bg-red-600 hover:bg-red-700 focus:bg-red-700">Join Now →</a>
+                        <a href="#plans"
+                            class="px-6 py-3 rounded-lg border border-white hover:bg-white hover:text-black focus:bg-white focus:text-black">View
+                            Membership Plans</a>
+                    </div>
+                </div>
+            </section>
+            <h2 class="text-3xl font-bold text-center">Our <span class="text-red-500">Training Programs</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-8">
+                <article class="flex overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
+                    <img src="images/program1.png" alt="Man doing a dumbbell curl" class="w-1/2 h-48 object-cover">
+                    <div class="w-1/2 p-4">
+                        <i class="fa-solid fa-dumbbell text-2xl text-red-500" aria-hidden="true"></i>
+                        <h3 class="mt-2 font-bold">Strength Training</h3>
+                        <p class="text-sm">Build muscle and increase strength.</p>
+                    </div>
+                </article>
+
+                <article class="flex overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
+                    <img src="images/program2.png" alt="Woman running on a treadmill" class="w-1/2 h-48 object-cover">
+                    <div class="w-1/2 p-4">
+                        <i class="fa-solid fa-heart-pulse text-2xl text-red-500" aria-hidden="true"></i>
+                        <h3 class="mt-2 font-bold">Cardio & Fat Loss</h3>
+                        <p class="text-sm">Burn calories and boost stamina.</p>
+                    </div>
+                </article>
+
+                <article class="flex overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
+                    <img src="images/functional.png" alt="Man training with battle ropes"
+                        class="w-1/2 h-48 object-cover">
+                    <div class="w-1/2 p-4">
+                        <i class="fa-solid fa-person-running text-2xl text-red-500" aria-hidden="true"></i>
+                        <h3 class="mt-2 font-bold">Functional Training</h3>
+                        <p class="text-sm">Improve balance and real-life strength.</p>
+                    </div>
+                </article>
+
+                <article class="flex overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
+                    <img src="images/yoga.png" alt="Woman doing yoga" class="w-1/2 h-48 object-cover">
+                    <div class="w-1/2 p-4">
+                        <i class="fa-solid fa-spa text-2xl text-red-500" aria-hidden="true"></i>
+                        <h3 class="mt-2 font-bold">Yoga & Mobility</h3>
+                        <p class="text-sm">Reduce stress and improve flexibility.</p>
+                    </div>
+                </article>
+
+                <article class="flex overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
+                    <img src="images/boxing.png" alt="Man hitting a punching bag" class="w-1/2 h-48 object-cover">
+                    <div class="w-1/2 p-4">
+                        <i class="fa-solid fa-hand-fist text-2xl text-red-500" aria-hidden="true"></i>
+                        <h3 class="mt-2 font-bold">Boxing & HIIT</h3>
+                        <p class="text-sm">Build endurance, speed and agility.</p>
+                    </div>
+                </article>
+
+                <article class="flex overflow-hidden rounded-lg border border-gray-300 dark:border-gray-800">
+                    <img src="images/group.png" alt="People doing squats in a group class"
+                        class="w-1/2 h-48 object-cover">
+                    <div class="w-1/2 p-4">
+                        <i class="fa-solid fa-users text-2xl text-red-500" aria-hidden="true"></i>
+                        <h3 class="mt-2 font-bold">Group Classes</h3>
+                        <p class="text-sm">Stay motivated with coach-led workouts.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="mt-8" id="plans">
+            <h2 class="text-3xl font-bold text-center">Membership <span class="text-red-500">Plans</span></h2>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
+                <article class="flex flex-col p-6 rounded-lg border border-gray-300 dark:border-gray-800">
+                    <h3 class="text-xl font-bold">Basic</h3>
+                    <p class="mt-2 text-3xl font-bold">₹999 <span class="text-sm">/month</span></p>
+                    <p class="mt-3 mb-4">✔ Gym access<br>✔ Basic support<br>✔ Locker facility</p>
+                    <a href="contact.html"
+                        class="mt-auto py-3 text-center rounded-lg border border-red-500 hover:bg-red-600 hover:text-white focus:bg-red-600 focus:text-white">Choose
+                        Basic</a>
+                </article>
+
+                <article class="flex flex-col p-6 rounded-lg border-2 border-red-500">
+                    <h3 class="text-xl font-bold">Pro <span class="text-sm text-red-500">Most Popular</span></h3>
+                    <p class="mt-2 text-3xl font-bold">₹1,499 <span class="text-sm">/month</span></p>
+                    <p class="mt-3 mb-4">✔ All Basic features<br>✔ Workout plan<br>✔ Diet consultation<br>✔ Monthly
+                        review</p>
+                    <a href="contact.html"
+                        class="mt-auto py-3 text-center rounded-lg bg-red-600 text-white hover:bg-red-700 focus:bg-red-700">Choose
+                        Pro</a>
+                </article>
+
+                <article class="flex flex-col p-6 rounded-lg border border-gray-300 dark:border-gray-800">
+                    <h3 class="text-xl font-bold">Elite</h3>
+                    <p class="mt-2 text-3xl font-bold">₹1,999 <span class="text-sm">/month</span></p>
+                    <p class="mt-3 mb-4">✔ All Pro features<br>✔ Personal training<br>✔ Priority support</p>
+                    <a href="contact.html"
+                        class="mt-auto py-3 text-center rounded-lg border border-red-500 hover:bg-red-600 hover:text-white focus:bg-red-600 focus:text-white">Choose
+                        Elite</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="mt-12">
+            <h2 class="text-3xl font-bold text-center">Frequently Asked <span class="text-red-500">Questions</span></h2>
+            <p class="mt-2 text-center">Have questions? We've got you covered.</p>
+
+            <div class="flex flex-col gap-3 mt-6 max-w-3xl mx-auto">
+                <details class="p-4 rounded-lg border border-gray-300 dark:border-gray-800">
+                    <summary class="flex justify-between gap-4 cursor-pointer font-bold">What are the gym timings? <span
+                            class="text-red-500" aria-hidden="true">+</span></summary>
+                    <p class="mt-2">Monday to Saturday 6 AM - 10 PM, Sunday 7 AM - 9 PM.</p>
+                </details>
+
+                <details class="p-4 rounded-lg border border-gray-300 dark:border-gray-800">
+                    <summary class="flex justify-between gap-4 cursor-pointer font-bold">Do you offer a trial or day
+                        pass? <span class="text-red-500" aria-hidden="true">+</span></summary>
+                    <p class="mt-2">Yes, you can book a one-day trial from our Contact page.</p>
+                </details>
+
+                <details class="p-4 rounded-lg border border-gray-300 dark:border-gray-800">
+                    <summary class="flex justify-between gap-4 cursor-pointer font-bold">Can I upgrade my membership
+                        plan later? <span class="text-red-500" aria-hidden="true">+</span></summary>
+                    <p class="mt-2">Yes, you can upgrade your plan at any time.</p>
+                </details>
+
+                <details class="p-4 rounded-lg border border-gray-300 dark:border-gray-800">
+                    <summary class="flex justify-between gap-4 cursor-pointer font-bold">Do I need a personal trainer?
+                        <span class="text-red-500" aria-hidden="true">+</span>
+                    </summary>
+                    <p class="mt-2">No, you can work out on your own. A trainer is there if you want guidance.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+    <footer class="px-4 py-8 md:px-12 text-sm bg-gray-100 dark:bg-gray-950">
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <div>
+                <p class="text-xl font-bold text-red-500"><i class="fa-solid fa-dumbbell" aria-hidden="true"></i> PLAY
+                    ON FITNESS</p>
+                <p class="mt-2">Jaipur's premium gym for strength, fitness and a healthier lifestyle.</p>
+                <div class="flex gap-4 mt-4 text-xl">
+                    <a href="https://instagram.com" aria-label="Instagram"
+                        class="hover:text-red-500 focus:text-red-500"><i class="fa-brands fa-instagram"
+                            aria-hidden="true"></i></a>
+                    <a href="https://youtube.com" aria-label="YouTube" class="hover:text-red-500 focus:text-red-500"><i
+                            class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    <a href="https://facebook.com" aria-label="Facebook"
+                        class="hover:text-red-500 focus:text-red-500"><i class="fa-brands fa-facebook"
+                            aria-hidden="true"></i></a>
+                    <a href="https://linkedin.com" aria-label="LinkedIn"
+                        class="hover:text-red-500 focus:text-red-500"><i class="fa-brands fa-linkedin"
+                            aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <nav aria-label="Footer" class="flex flex-col gap-1">
+                <p class="font-bold">Quick Links</p>
+                <a href="index.html" class="hover:text-red-500 focus:text-red-500">Home</a>
+                <a href="services.html" class="text-red-500">Services</a>
+                <a href="gallery.html" class="hover:text-red-500 focus:text-red-500">Gallery</a>
+                <a href="contact.html" class="hover:text-red-500 focus:text-red-500">Contact</a>
+            </nav>
+
+            <div>
+                <p class="font-bold">Our Services</p>
+                <p>Strength Training<br>Cardio & Fat Loss<br>Personal Training<br>Membership Plans</p>
+            </div>
+
+            <div>
+                <p class="font-bold">Contact Info</p>
+                <p><i class="fa-solid fa-location-dot text-red-500" aria-hidden="true"></i> C-Scheme, Jaipur - 302001
+                </p>
+                <p><i class="fa-solid fa-phone text-red-500" aria-hidden="true"></i> +91 98765 4XXXX</p>
+                <p><i class="fa-solid fa-envelope text-red-500" aria-hidden="true"></i> hello@playonfitness.in</p>
+            </div>
+
+            <div>
+                <p class="font-bold">Gym Timings</p>
+                <p><i class="fa-regular fa-clock text-red-500" aria-hidden="true"></i> Mon - Sat: 6 AM - 10
+                    PM<br>Sunday: 7 AM - 9 PM</p>
+            </div>
+        </div>
+
+        <div class="flex flex-wrap justify-between gap-2 mt-6 pt-4 border-t border-gray-300 dark:border-gray-800">
+            <p>© 2026 Play On Fitness. All Rights Reserved.</p>
+            <p>Privacy Policy | Terms & Conditions</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
